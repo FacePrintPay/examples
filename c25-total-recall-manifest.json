@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/examples",
+  "stack": [
+    ".md(27)",
+    ".cpp(27)",
+    ".txt(26)",
+    ".sh(22)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 examples | Constellation-25",
+  "file_count": 220,
+  "gh_pages_url": "https://faceprintpay.github.io/examples/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/coral-server/examples/camel-search-maths/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/batched.swift/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/batched/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/convert-llama2c-to-ggml/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/debug/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/deprecation-warning/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/diffusion/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/embedding/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/eval-callback/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/gguf-hash/README.md"
+  ],
+  "synced_at": "2026-12-21T21:23:37.871513"
+}
